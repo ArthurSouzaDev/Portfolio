@@ -55,7 +55,7 @@ export const landingPageProjects: Project[] = [
   },
     {
     name: "Dr Felipe Damascena",
-    href: "https://landing-page-dr-felipe.vercel.app/",
+    href: "https://www.felipedamascena.com.br/",
     stack: "NextJs · Type · React",
     placeholder: false,
     nicho: "Saúde",
@@ -84,7 +84,7 @@ export const landingPageProjects: Project[] = [
   },
   {
     name: "Dr Débora Portilho",
-    href: "https://landing-page-dra-debora.vercel.app/",
+    href: "https://www.deboraportilho.com.br/",
     stack: "NextJs · Type · React",
     placeholder: false,
     nicho: "Saúde",
